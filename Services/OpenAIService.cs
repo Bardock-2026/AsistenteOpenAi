@@ -21,7 +21,7 @@ namespace AsistenteOpenAi.Services
                 throw new ArgumentException("El nombre del modelo no puede estar vacío.", nameof(modelo));
             }
 
-            this.cliente = new ResponsesClient("");
+            this.cliente = new ResponsesClient("TU CLAVE AQUI");
             this.modelo = modelo;
         }
 
