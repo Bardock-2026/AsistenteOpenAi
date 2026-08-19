@@ -21,7 +21,7 @@ namespace AsistenteOpenAi.Services
                 throw new ArgumentException("El nombre del modelo no puede estar vacío.", nameof(modelo));
             }
 
-            this.cliente = new ResponsesClient("TU CLAVE AQUI");
+            this.cliente = new ResponsesClient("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");
             this.modelo = modelo;
         }
 
