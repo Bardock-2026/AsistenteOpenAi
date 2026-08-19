@@ -18,7 +18,7 @@ namespace AsistenteOpenAi.Services
             if (string.IsNullOrWhiteSpace(modelo))
                 throw new ArgumentException("El nombre del modelo no puede estar vacío.", nameof(modelo));
 
-            this.cliente = new ResponsesClient("TU CLAVE SECRETA API");
+            this.cliente = new ResponsesClient("TU_API_KEY");
             this.modelo = modelo;
         }
 
